@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache
+.pytest_cache
+.hypotheses
+
+# Data
+*.h5
+*.hdf5
+*.pt
+*.parquet
+*.mp4
+*.json
+
+# Specific project folders
+build_blocks_1/
+lerobot_build_blocks_dataset/
+lerobot/
